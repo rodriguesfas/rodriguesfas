@@ -4,7 +4,7 @@
 
 Software engineer, researcher, and entrepreneur. I'm co-founder of [Octor](https://octor.com.br/), a clinical management healthtech with AI, where I lead engineering and operations: product, clinical transcription and search with locally served models, and self-hosted bare-metal infrastructure. I'm a PhD candidate in Computer Science at UFPE/CIn, researching clinical NLP and knowledge graphs in Portuguese.
 
-My career spans fronts that rarely coexist: I have published in NLP (LREC 2020), built assistive technology (DAVI, augmentative communication), robotics and embedded hardware, teach and coordinate a TI extension program at UniFAP (NExTI), and build aviation software on official aeronautical data.
+My career spans fronts that rarely coexist: I have published in NLP (LREC 2020), built assistive technology (DAVI, augmentative communication), robotics and embedded hardware, taught and coordinated a TI extension program at UniFAP (NExTI, 2025–2026), and build aviation software on official aeronautical data.
 
 ## 🧭 What I do
 
@@ -13,7 +13,7 @@ My career spans fronts that rarely coexist: I have published in NLP (LREC 2020),
 - **🖥️ Bare-metal infrastructure & GPU inference** — Self-hosted production and development servers: container orchestration, infrastructure as code, backup and recovery, secrets management, monitoring, and GPU workers for transcription and LLM inference on an internal network.
 - **✈️ Aviation** — [PrimeFlight](https://github.com/primeflight): aviation software built on official aeronautical data (ANAC/DECEA, REDEMET, RAB).
 - **♿ Assistive technology** — [DAVI](https://github.com/Dispositivo-DAVI/DAVI), a wearable device for visually impaired people, and research in augmentative and alternative communication (AAC).
-- **🎓 Education & robotics** — Professor at UniFAP and coordinator of NExTI (IT Extension Center), educational and competitive robotics, CubeSat, and science olympiads.
+- **🎓 Education & robotics** — Former professor at UniFAP and coordinator of NExTI (IT Extension Center, 2025–2026), educational and competitive robotics, CubeSat, and science olympiads.
 - **🔧 Hardware & IoT** — Arduino, Raspberry Pi, RFID, computer vision, and embedded systems in the field.
 - **🚀 Entrepreneurship** — Serial founder across health, agriculture, food, real estate, and software.
 
